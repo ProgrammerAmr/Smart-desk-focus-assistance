@@ -1,0 +1,34 @@
+# Personal Claude Code notes
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Private data: never commit
+data/
+evaluation/clips/
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+.env
+
+# Downloaded models
+models/
+*.task
+*.pt
+*.onnx
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Frontend
+node_modules/
+dist/
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
